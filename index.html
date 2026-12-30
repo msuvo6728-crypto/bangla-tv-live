@@ -1,5 +1,163 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Embed test</title><style>iframe{width:100%;aspect-ratio:16/9;border:0}</style></head><body>
-<h1>YouTube live embed test</h1>
-<iframe id="a" src="https://www.youtube.com/embed/live_stream?channel=UCxHoBXkY88Tb8z1Ssj6CWsQ" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-<iframe src="https://www.youtube.com/embed/Gd66yq0Qy8Q" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-</body></html>
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070b12">
+  <title>টিভি ঘর — ফ্রি লাইভ টিভি | বাংলাদেশ ও বিশ্বের চ্যানেল</title>
+  <meta name="description" content="টিভি ঘর — বাংলাদেশ, ভারত ও বিশ্বের জনপ্রিয় টিভি চ্যানেলের ফ্রি লাইভ স্ট্রিম এক জায়গায়। মোবাইল ও ডেস্কটপে কোনো অ্যাপ ছাড়াই সরাসরি দেখুন।">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="টিভি ঘর — ফ্রি লাইভ টিভি">
+  <meta property="og:description" content="সংবাদ, বিনোদন, খেলা, ইসলামিক ও আন্তর্জাতিক চ্যানেলের সরাসরি সম্প্রচার — এক জায়গায়, সম্পূর্ণ ফ্রি।">
+  <meta property="og:image" content="icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/hind-siliguri-bengali-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/hind-siliguri-bengali-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#channels">চ্যানেল তালিকায় যান</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="./" aria-label="টিভি ঘর হোম">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6.5" width="19" height="13" rx="3.2"/><path d="m8 2.8 3 3.4 3-3.4"/><path d="m10.4 10.6 4.4 2.9-4.4 2.9z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>টিভি ঘর</strong>
+          <small>ফ্রি লাইভ টিভি</small>
+        </span>
+      </a>
+
+      <nav class="top-actions" aria-label="দ্রুত কাজ">
+        <button id="favBtn" class="btn ghost" type="button" aria-label="প্রিয় চ্যানেল দেখুন">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.68 5.43 6 .87-4.34 4.23 1.02 5.97L12 16.88 6.64 19.7l1.02-5.97L3.32 9.5l6-.87L12 3.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span class="hide-sm">প্রিয়</span>
+          <span id="favCount" class="count" aria-hidden="true">০</span>
+        </button>
+        <button id="shareBtn" class="btn primary" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>
+          <span>শেয়ার</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="sr-only">টিভি ঘর — বাংলাদেশ ও বিশ্বের ফ্রি লাইভ টিভি চ্যানেল</h1>
+
+    <div class="wrap layout">
+      <section class="stage" aria-label="লাইভ টিভি প্লেয়ার">
+        <div class="player" id="player">
+          <div class="player-top" aria-hidden="true">
+            <span class="live-pill"><i></i> LIVE</span>
+            <span class="player-ch" id="playerCh">সময় টিভি</span>
+          </div>
+
+          <button class="poster" id="poster" type="button" aria-label="সময় টিভি লাইভ চালু করুন">
+            <span class="poster-logo" id="posterLogoWrap" data-fb="স">
+              <span class="logo-fb" aria-hidden="true">স</span>
+              <img id="posterLogo" src="logos/somoy.webp" alt="" width="96" height="96">
+            </span>
+            <span class="poster-name" id="posterName">সময় টিভি</span>
+            <span class="poster-cta">
+              <span class="play-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              <span>লাইভ দেখুন</span>
+            </span>
+            <span class="poster-meta"><i class="dot"></i> সরাসরি সম্প্রচার • সম্পূর্ণ ফ্রি</span>
+          </button>
+
+          <div class="player-loader" id="loader" hidden>
+            <span class="spinner" aria-hidden="true"></span>
+            <span id="loaderText">চ্যানেল লোড হচ্ছে…</span>
+          </div>
+
+          <div class="player-error" id="playerError" role="alert" hidden>
+            <span class="err-ico" aria-hidden="true">!</span>
+            <strong>স্ট্রিমটি এখন লোড হচ্ছে না</strong>
+            <p id="errText">ইন্টারনেট সংযোগ ঠিক আছে কিনা দেখুন, অথবা আবার চেষ্টা করুন।</p>
+            <div class="err-actions">
+              <button class="btn primary" id="retryBtn" type="button">আবার চেষ্টা করুন</button>
+              <a class="btn ghost" id="errYt" href="#" target="_blank" rel="noopener">YouTube-এ দেখুন ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-head">
+            <span class="avatar" id="infoLogoWrap" data-fb="স">
+              <span class="logo-fb" aria-hidden="true">স</span>
+              <img id="infoLogo" src="logos/somoy.webp" alt="" width="56" height="56">
+            </span>
+            <div class="info-text">
+              <div class="title-row">
+                <h2 id="chName">সময় টিভি</h2>
+                <span class="onair"><i></i> LIVE</span>
+                <span class="badge" id="chCat">সংবাদ</span>
+              </div>
+              <p class="ch-en" id="chEn">Somoy TV</p>
+            </div>
+            <div class="info-actions">
+              <button class="icon-btn" id="favToggle" type="button" aria-pressed="false" aria-label="প্রিয় তালিকায় যোগ করুন" title="প্রিয় তালিকায় যোগ করুন">
+                <svg class="star-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.68 5.43 6 .87-4.34 4.23 1.02 5.97L12 16.88 6.64 19.7l1.02-5.97L3.32 9.5l6-.87L12 3.2z"/></svg>
+              </button>
+              <button class="icon-btn" id="shareChBtn" type="button" aria-label="এই চ্যানেলের লিংক শেয়ার করুন" title="শেয়ার করুন">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>
+              </button>
+              <a class="btn soft yt-link" id="ytLink" href="https://www.youtube.com/channel/UCxHoBXkY88Tb8z1Ssj6CWsQ/live" target="_blank" rel="noopener" title="YouTube-এ সরাসরি দেখুন">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29.5 29.5 0 0 0 2 12a29.5 29.5 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2c.3-1.6.4-3.2.4-4.8s-.1-3.2-.4-4.8zM10 15.2V8.8l5.2 3.2-5.2 3.2z"/></svg>
+                <span>YouTube-এ দেখুন</span>
+              </a>
+            </div>
+          </div>
+          <p class="ch-desc" id="chDesc">বাংলাদেশের শীর্ষ ২৪ ঘণ্টার সংবাদ চ্যানেল</p>
+          <div class="quick-row">
+            <span class="quick-label">দ্রুত দেখুন</span>
+            <div class="quick-list" id="quickList" role="group" aria-label="জনপ্রিয় চ্যানেল"></div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="panel" id="channels" aria-label="চ্যানেল তালিকা">
+        <div class="panel-head">
+          <div class="panel-title">
+            <h3>চ্যানেল তালিকা</h3>
+            <p class="panel-sub" id="countText">৪০টি চ্যানেল</p>
+          </div>
+          <div class="search" role="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg>
+            <input id="searchInput" type="search" placeholder="চ্যানেল খুঁজুন…" aria-label="চ্যানেল খুঁজুন" autocomplete="off" spellcheck="false" enterkeyhint="search">
+            <button class="clear" id="clearSearch" type="button" aria-label="সার্চ মুছুন" hidden>×</button>
+          </div>
+        </div>
+        <div class="cats" id="cats" role="tablist" aria-label="ক্যাটাগরি"></div>
+        <div class="ch-grid" id="chGrid" role="tabpanel" aria-label="চ্যানেলসমূহ"></div>
+        <div class="empty" id="empty" hidden>
+          <span class="empty-ico" aria-hidden="true">📺</span>
+          <strong id="emptyTitle">কোনো চ্যানেল পাওয়া যায়নি</strong>
+          <p id="emptyText">অন্য নাম দিয়ে খুঁজে দেখুন, অথবা সব চ্যানেল দেখুন।</p>
+          <button class="btn ghost" id="emptyReset" type="button">সব চ্যানেল দেখুন</button>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="wrap footer">
+      <p><strong>টিভি ঘর</strong> — বাংলাদেশ ও বিশ্বের জনপ্রিয় টিভি চ্যানেলের ফ্রি লাইভ ডিরেক্টরি। সব স্ট্রিমের স্বত্ব সংশ্লিষ্ট চ্যানেল ও ব্রডকাস্টারের; এখানে শুধু তাদের পাবলিক/অফিসিয়াল লাইভ লিংক এমবেড করা হয়। কোনো চ্যানেল না চললে <a href="https://github.com/msuvo6728-crypto/bangla-tv-live/issues" target="_blank" rel="noopener">রিপোর্ট করুন</a>।</p>
+      <p class="footer-meta">কোনো অ্যাপ ইনস্টল করতে হবে না • মোবাইল ও ডেস্কটপে চলে • © <span id="year">২০২৬</span> টিভি ঘর</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript">চ্যানেল দেখতে ব্রাউজারে জাভাস্ক্রিপ্ট চালু করুন।</div></noscript>
+
+  <script src="data.js" defer></script>
+  <script src="vendor/hls.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

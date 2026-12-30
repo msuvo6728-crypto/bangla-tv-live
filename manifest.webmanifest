@@ -1,0 +1,18 @@
+{
+  "name": "টিভি ঘর — ফ্রি লাইভ টিভি",
+  "short_name": "টিভি ঘর",
+  "description": "বাংলাদেশ, ভারত ও বিশ্বের জনপ্রিয় টিভি চ্যানেলের ফ্রি লাইভ স্ট্রিম এক জায়গায়।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b12",
+  "theme_color": "#070b12",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

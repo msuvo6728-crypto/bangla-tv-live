@@ -1,0 +1,456 @@
+// টিভি ঘর — চ্যানেল তালিকা (সব সোর্স পাবলিক/অফিসিয়াল লাইভ লিংক)
+const CHANNELS = [
+ {
+  "id": "somoy",
+  "bn": "সময় টিভি",
+  "en": "Somoy TV",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UCxHoBXkY88Tb8z1Ssj6CWsQ",
+  "logo": "logos/somoy.webp",
+  "desc": "বাংলাদেশের শীর্ষ ২৪ ঘণ্টার সংবাদ চ্যানেল",
+  "featured": true
+ },
+ {
+  "id": "jamuna",
+  "bn": "যমুনা টিভি",
+  "en": "Jamuna TV",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UCN6sm8iHiPd0cnoUardDAnw",
+  "logo": "logos/jamuna.webp",
+  "desc": "সর্বশেষ সংবাদ ও অনুসন্ধানী প্রতিবেদন, ২৪ ঘণ্টা",
+  "featured": true
+ },
+ {
+  "id": "independent",
+  "bn": "ইনডিপেনডেন্ট টিভি",
+  "en": "Independent TV",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UCATUkaOHwO9EP_W87zCiPbA",
+  "logo": "logos/independent.webp",
+  "desc": "স্বাধীন সংবাদ ও বিনোদন, ২৪ ঘণ্টা লাইভ",
+  "featured": true
+ },
+ {
+  "id": "ekattor",
+  "bn": "একাত্তর টিভি",
+  "en": "Ekattor TV",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UCtqvtAVmad5zywaziN6CbfA",
+  "logo": "logos/ekattor.webp",
+  "desc": "সংবাদ, চলমান ঘটনা ও সরাসরি সম্প্রচার",
+  "featured": false
+ },
+ {
+  "id": "ntv",
+  "bn": "এনটিভি",
+  "en": "NTV",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UC0V3IJCnr6ZNjB9t_GLhFFA",
+  "logo": "logos/ntv.webp",
+  "desc": "সংবাদ, বিনোদন ও অনুষ্ঠান — ২৪ ঘণ্টা",
+  "featured": true
+ },
+ {
+  "id": "dbc",
+  "bn": "ডিবিসি নিউজ",
+  "en": "DBC News",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UCUvXoiDEKI8VZJrr58g4VAw",
+  "logo": "logos/dbc.webp",
+  "desc": "সর্বশেষ সংবাদ ও বিশ্লেষণ, ২৪ ঘণ্টা",
+  "featured": false
+ },
+ {
+  "id": "news24",
+  "bn": "নিউজ ২৪",
+  "en": "News24",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UCb2O5Uo4a26CdTE7_2QA-jA",
+  "logo": "logos/news24.webp",
+  "desc": "বিশ্বস্ত সংবাদ ও ব্রেকিং নিউজ, ২৪ ঘণ্টা",
+  "featured": false
+ },
+ {
+  "id": "channel24",
+  "bn": "চ্যানেল ২৪",
+  "en": "Channel 24",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UCHLqIOMPk20w-6cFgkA90jw",
+  "logo": "logos/channel24.webp",
+  "desc": "বাংলাদেশ ও বিশ্বের সর্বশেষ খবর, ২৪ ঘণ্টা",
+  "featured": false
+ },
+ {
+  "id": "atnnews",
+  "bn": "এটিএন নিউজ",
+  "en": "ATN News",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UCKlhfq1ILoAFav7iw5iCnfA",
+  "logo": "logos/atnnews.webp",
+  "desc": "২৪ ঘণ্টার সংবাদ ও চলমান আপডেট",
+  "featured": false
+ },
+ {
+  "id": "banglavision",
+  "bn": "বাংলা ভিশন",
+  "en": "Bangla Vision",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UCAIEufoszs1J38-pKECORRg",
+  "logo": "logos/banglavision.webp",
+  "desc": "সংবাদ ও বিনোদনমূলক অনুষ্ঠানের সরাসরি সম্প্রচার",
+  "featured": false
+ },
+ {
+  "id": "desh",
+  "bn": "দেশ টিভি",
+  "en": "Desh TV",
+  "cat": "news",
+  "type": "youtube",
+  "src": "UCqyt55f3byoK8rjgO0LBe4Q",
+  "logo": "logos/desh.webp",
+  "desc": "দেশ-বিদেশের সংবাদ ও অনুষ্ঠান, লাইভ",
+  "featured": false
+ },
+ {
+  "id": "channeli",
+  "bn": "চ্যানেল আই",
+  "en": "Channel i",
+  "cat": "ent",
+  "type": "youtube",
+  "src": "UCA9CI-VL_LzlIROr2_n4iqA",
+  "logo": "logos/channeli.webp",
+  "desc": "সংবাদ, নাটক, সিনেমা ও বিনোদন — ২৪ ঘণ্টা",
+  "featured": true
+ },
+ {
+  "id": "rtv",
+  "bn": "আরটিভি",
+  "en": "RTV",
+  "cat": "ent",
+  "type": "youtube",
+  "src": "UCR0hSGudjeZfnGL3uodU9Sw",
+  "logo": "logos/rtv.webp",
+  "desc": "বিনোদন, সংবাদ ও তথ্য-প্রযুক্তি, ২৪ ঘণ্টা",
+  "featured": true
+ },
+ {
+  "id": "tsports",
+  "bn": "টি স্পোর্টস",
+  "en": "T Sports",
+  "cat": "sports",
+  "type": "youtube",
+  "src": "UC2t9imwIR7xlDfma3CmRKJQ",
+  "logo": "logos/tsports.webp",
+  "desc": "ম্যাচ চলাকালীন সরাসরি সম্প্রচার — বাংলাদেশের ক্রিকেট, ফুটবল ও খেলাধুলা",
+  "featured": false
+ },
+ {
+  "id": "starjalsha",
+  "bn": "স্টার জলসা",
+  "en": "Star Jalsha",
+  "cat": "ent",
+  "type": "hls",
+  "src": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
+  "logo": "logos/starjalsha.webp",
+  "desc": "জনপ্রিয় বাংলা সিরিয়াল ও বিনোদন",
+  "featured": true
+ },
+ {
+  "id": "zeebangla",
+  "bn": "জি বাংলা",
+  "en": "Zee Bangla",
+  "cat": "ent",
+  "type": "hls",
+  "src": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
+  "logo": "logos/zeebangla.webp",
+  "desc": "বাংলা ধারাবাহিক ও রিয়েলিটি শো",
+  "featured": false
+ },
+ {
+  "id": "rupashi",
+  "bn": "রূপসী বাংলা",
+  "en": "Rupashi Bangla",
+  "cat": "ent",
+  "type": "hls",
+  "src": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8",
+  "logo": "logos/rupashi.webp",
+  "desc": "বাংলা সংগীত, নাটক ও বিনোদন",
+  "featured": false
+ },
+ {
+  "id": "deshitv",
+  "bn": "দেশি টিভি",
+  "en": "Deshi TV",
+  "cat": "ent",
+  "type": "hls",
+  "src": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8",
+  "logo": "logos/deshitv.webp",
+  "desc": "প্রবাসী বাংলা সম্প্রদায়ের টেলিভিশন ও বিনোদন",
+  "featured": false
+ },
+ {
+  "id": "azantv",
+  "bn": "আজান টিভি",
+  "en": "Azan TV",
+  "cat": "islamic",
+  "type": "hls",
+  "src": "https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8",
+  "logo": "logos/azantv.webp",
+  "desc": "ইসলামিক আলোচনা ও আজান — ২৪ ঘণ্টা",
+  "featured": false
+ },
+ {
+  "id": "madani",
+  "bn": "মাদানি চ্যানেল বাংলা",
+  "en": "Madani Channel Bangla",
+  "cat": "islamic",
+  "type": "hls",
+  "src": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
+  "logo": "logos/madani.webp",
+  "desc": "ইসলামিক শিক্ষা ও দাওয়াহ অনুষ্ঠান",
+  "featured": false
+ },
+ {
+  "id": "peacetv",
+  "bn": "পিস টিভি বাংলা",
+  "en": "Peace TV Bangla",
+  "cat": "islamic",
+  "type": "hls",
+  "src": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
+  "logo": "logos/peacetv.webp",
+  "desc": "ইসলামের শান্তির বার্তা — বাংলা ভাষায়",
+  "featured": false
+ },
+ {
+  "id": "republicbangla",
+  "bn": "রিপাবলিক বাংলা",
+  "en": "Republic Bangla",
+  "cat": "india",
+  "type": "youtube",
+  "src": "UCajVjEHDoVn_AHsunUZz_EQ",
+  "logo": "logos/republicbangla.webp",
+  "desc": "পশ্চিমবঙ্গের ২৪ ঘণ্টার বাংলা সংবাদ",
+  "featured": false
+ },
+ {
+  "id": "zee24ghanta",
+  "bn": "জি ২৪ ঘণ্টা",
+  "en": "Zee 24 Ghanta",
+  "cat": "india",
+  "type": "youtube",
+  "src": "UCdF5Q5QVbYstYrTfpgUl0ZA",
+  "logo": "logos/zee24ghanta.webp",
+  "desc": "বাংলা সংবাদ ও LIVE আপডেট",
+  "featured": false
+ },
+ {
+  "id": "tv9bangla",
+  "bn": "টিভি৯ বাংলা",
+  "en": "TV9 Bangla",
+  "cat": "india",
+  "type": "youtube",
+  "src": "UCHCR4UFsGwd_VcDa0-a4haw",
+  "logo": "logos/tv9bangla.webp",
+  "desc": "পশ্চিমবঙ্গ ও দেশের সর্বশেষ খবর",
+  "featured": false
+ },
+ {
+  "id": "aajtak",
+  "bn": "আজ তক",
+  "en": "Aaj Tak",
+  "cat": "india",
+  "type": "youtube",
+  "src": "UCt4t-jeY85JegMlZ-E5UWtA",
+  "logo": "logos/aajtak.webp",
+  "desc": "ভারতের শীর্ষ হিন্দি সংবাদ চ্যানেল, ২৪ ঘণ্টা",
+  "featured": false
+ },
+ {
+  "id": "ndtv",
+  "bn": "এনডিটিভি",
+  "en": "NDTV 24x7",
+  "cat": "india",
+  "type": "youtube",
+  "src": "UCZFMm1mMw0F81Z37aaEzTUA",
+  "logo": "logos/ndtv.webp",
+  "desc": "ভারত ও বিশ্বের নির্ভরযোগ্য সংবাদ",
+  "featured": false
+ },
+ {
+  "id": "indiatoday",
+  "bn": "ইন্ডিয়া টুডে",
+  "en": "India Today",
+  "cat": "india",
+  "type": "youtube",
+  "src": "UCYPvAwZP8pZhSMW8qs7cVCw",
+  "logo": "logos/indiatoday.webp",
+  "desc": "ব্রেকিং নিউজ ও গভীর বিশ্লেষণ, ২৪ ঘণ্টা",
+  "featured": false
+ },
+ {
+  "id": "ddnews",
+  "bn": "ডিডি নিউজ",
+  "en": "DD News",
+  "cat": "india",
+  "type": "youtube",
+  "src": "UCKwucPzHZ7zCUIf7If-Wo1g",
+  "logo": "logos/ddnews.webp",
+  "desc": "ভারতের রাষ্ট্রীয় সংবাদ চ্যানেল",
+  "featured": false
+ },
+ {
+  "id": "wion",
+  "bn": "উইওন",
+  "en": "WION",
+  "cat": "india",
+  "type": "youtube",
+  "src": "UC_gUM8rL-Lrg6O3adPW9K1g",
+  "logo": "logos/wion.webp",
+  "desc": "বিশ্ব সংবাদ ও ভূরাজনীতি",
+  "featured": false
+ },
+ {
+  "id": "aljazeera",
+  "bn": "আল জাজিরা ইংরেজি",
+  "en": "Al Jazeera English",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+  "logo": "logos/aljazeera.webp",
+  "desc": "বিশ্বের অন্যতম শীর্ষ সংবাদ নেটওয়ার্ক",
+  "featured": true
+ },
+ {
+  "id": "dw",
+  "bn": "ডিডব্লিউ নিউজ",
+  "en": "DW News",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UCknLrEdhRCp1aegoMqRaCZg",
+  "logo": "logos/dw.webp",
+  "desc": "জার্মানির আন্তর্জাতিক সংবাদ চ্যানেল",
+  "featured": false
+ },
+ {
+  "id": "france24",
+  "bn": "ফ্রান্স ২৪",
+  "en": "France 24 English",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
+  "logo": "logos/france24.webp",
+  "desc": "আন্তর্জাতিক সংবাদ ও বিশ্লেষণ, ইংরেজিতে",
+  "featured": false
+ },
+ {
+  "id": "skynews",
+  "bn": "স্কাই নিউজ",
+  "en": "Sky News",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UCoMdktPbSTixAyNGwb-UYkQ",
+  "logo": "logos/skynews.webp",
+  "desc": "যুক্তরাজ্যের ২৪ ঘণ্টার সংবাদ চ্যানেল",
+  "featured": false
+ },
+ {
+  "id": "bloomberg",
+  "bn": "ব্লুমবার্গ টেলিভিশন",
+  "en": "Bloomberg Television",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UCIALMKvObZNtJ6AmdCLP7Lg",
+  "logo": "logos/bloomberg.webp",
+  "desc": "বিশ্বের ব্যবসা, বাজার ও অর্থনীতির খবর",
+  "featured": false
+ },
+ {
+  "id": "abcnews",
+  "bn": "এবিসি নিউজ",
+  "en": "ABC News",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UCBi2mrWuNuyYy4gbM6fU18Q",
+  "logo": "logos/abcnews.webp",
+  "desc": "আমেরিকার শীর্ষ সংবাদ সম্প্রচার, ২৪ ঘণ্টা",
+  "featured": false
+ },
+ {
+  "id": "nbcnews",
+  "bn": "এনবিসি নিউজ",
+  "en": "NBC News",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UCeY0bbntWzzVIaj2z3QigXg",
+  "logo": "logos/nbcnews.webp",
+  "desc": "বিশ্ব সংবাদ ও ব্রেকিং আপডেট",
+  "featured": false
+ },
+ {
+  "id": "trtworld",
+  "bn": "টিআরটি ওয়ার্ল্ড",
+  "en": "TRT World",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UC7fWeaHhqgM4Ry-RMpM2YYw",
+  "logo": "logos/trtworld.webp",
+  "desc": "তুরস্কভিত্তিক আন্তর্জাতিক সংবাদ চ্যানেল",
+  "featured": false
+ },
+ {
+  "id": "nhk",
+  "bn": "এনএইচকে ওয়ার্ল্ড",
+  "en": "NHK WORLD-JAPAN",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UCSPEjw8F2nQDtmUKPFNF7_A",
+  "logo": "logos/nhk.webp",
+  "desc": "জাপানের আন্তর্জাতিক সংবাদ ও সংস্কৃতি",
+  "featured": false
+ },
+ {
+  "id": "cna",
+  "bn": "সিএনএ",
+  "en": "CNA",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UC83jt4dlz1Gjl58fzQrrKZg",
+  "logo": "logos/cna.webp",
+  "desc": "এশিয়ার সংবাদ ও ডকুমেন্টারি, ২৪ ঘণ্টা",
+  "featured": false
+ },
+ {
+  "id": "euronews",
+  "bn": "ইউরোনিউজ",
+  "en": "Euronews",
+  "cat": "world",
+  "type": "youtube",
+  "src": "UCSrZ3UV4jOidv8ppoVuvW9Q",
+  "logo": "logos/euronews.webp",
+  "desc": "ইউরোপ ও বিশ্বের সংবাদ, ইংরেজিতে",
+  "featured": false
+ }
+];
+
+const CATS = [
+ {id:"all",bn:"সব"},
+ {id:"news",bn:"সংবাদ"},
+ {id:"ent",bn:"বিনোদন"},
+ {id:"sports",bn:"খেলা"},
+ {id:"islamic",bn:"ইসলামিক"},
+ {id:"india",bn:"ভারত"},
+ {id:"world",bn:"বিশ্ব"},
+ {id:"fav",bn:"প্রিয়",star:true}
+];
+
+const CAT_LABEL = {news:"সংবাদ",ent:"বিনোদন",sports:"খেলা",islamic:"ইসলামিক",india:"ভারত",world:"বিশ্ব"};
